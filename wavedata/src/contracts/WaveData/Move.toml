@@ -1,0 +1,8 @@
+[package]
+name = "wavedata"
+version = "0.1.0"
+edition = "2024"
+
+[addresses]
+wavedata = "0x0"
+
